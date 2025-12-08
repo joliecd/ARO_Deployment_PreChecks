@@ -1,8 +1,8 @@
 # ARO Deployment PowerShell Scripts - Enhanced Edition v2.0
 
-Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster deployment with **interactive VM selection**, **multi-region support**, and **enhanced validation**.
+Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster deployment with **interactive VM selection**, **multi-region support**, and **enhanced validation**. This script will check your Azure subscription readiness, allow you to customize VM sizes, and guide you through deploying a production-ready ARO cluster.
 
-## **What's New in Version 2.0**
+## **Version 2.0**
 
 -  **Interactive VM Selection** - Choose VM families (D/E/F), generations (v5/v4/v3/v2), and core counts
 -  **Multi-Region Support** - Deploy to any Azure region with real-time availability checking
@@ -637,7 +637,7 @@ az group delete --name aro-eastus-rg --yes --no-wait
 - Professional CLI interface
 - Comprehensive documentation
 
-### **v1.0** (November 2025)
+### **v1.0** (November 202)
 - Initial release
 - Basic validation scripts
 - Automated deployment workflow
