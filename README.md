@@ -2,20 +2,20 @@
 
 Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster deployment with **interactive VM selection**, **multi-region support**, and **enhanced validation**.
 
-## ?? **What's New in Version 2.0**
+## **What's New in Version 2.0**
 
-- ? **Interactive VM Selection** - Choose VM families (D/E/F), generations (v5/v4/v3/v2), and core counts
-- ?? **Multi-Region Support** - Deploy to any Azure region with real-time availability checking
-- ?? **Smart Validation** - Zone availability verification and SKU restriction detection
-- ?? **Enhanced Reporting** - Detailed summaries with deployment-ready commands
-- ?? **Verbose Logging** - Troubleshooting mode with Azure CLI command visibility
-- ?? **Export Reports** - Generate timestamped validation reports
-- ?? **Streamlined UX** - Beautiful CLI interface with progress indicators and emojis
-- ?? **CI/CD Ready** - Full parameter support for automation
+-  **Interactive VM Selection** - Choose VM families (D/E/F), generations (v5/v4/v3/v2), and core counts
+-  **Multi-Region Support** - Deploy to any Azure region with real-time availability checking
+-  **Smart Validation** - Zone availability verification and SKU restriction detection
+-  **Enhanced Reporting** - Detailed summaries with deployment-ready commands
+-  **Verbose Logging** - Troubleshooting mode with Azure CLI command visibility
+-  **Export Reports** - Generate timestamped validation reports
+-  **Streamlined UX** - Beautiful CLI interface with progress indicators and emojis
+-  **CI/CD Ready** - Full parameter support for automation
 
 ---
 
-## ?? Prerequisites
+## Prerequisites
 
 - **PowerShell 5.1+** (Windows PowerShell or PowerShell Core)
 - **Azure CLI 2.30.0+** ([Download](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli))
@@ -26,7 +26,7 @@ Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster de
 
 ---
 
-## ?? Scripts Overview
+## Scripts Overview
 
 | Script | Purpose | Time | New Features |
 |--------|---------|------|--------------|
@@ -41,7 +41,7 @@ Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster de
 
 ---
 
-## ? Quick Start - Enhanced Workflow
+## Quick Start - Enhanced Workflow
 
 ### **Option 1: Fully Interactive** (Recommended for first-time users)
 
@@ -112,7 +112,7 @@ Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster de
 
 ---
 
-## ?? Enhanced Validation Script - Deep Dive
+## Enhanced Validation Script - Deep Dive
 
 ### **ARO-Quick-Validation.ps1** - The Star of v2.0
 
@@ -127,7 +127,7 @@ When you choose to customize VMs, you'll go through 4 simple steps for each node
 
 Step 1 of 4: Select VM Family
 
-  1. D-Series ?
+  1. D-Series 
      General purpose (Balanced CPU/Memory)
   2. E-Series
      Memory optimized (High memory/CPU ratio)
@@ -151,9 +151,9 @@ Select (1-4, Enter=v3): _
 ```
 Step 3 of 4: Select Core Count
 
-  1. ? 8 vCPUs - 32 GB RAM
-  2. ? 16 vCPUs - 64 GB RAM
-  3. ? 32 vCPUs - 128 GB RAM
+  1. 8 vCPUs - 32 GB RAM
+  2. 16 vCPUs - 64 GB RAM
+  3. 32 vCPUs - 128 GB RAM
 
 Select (1-3, Enter=default): _
 ```
@@ -172,14 +172,14 @@ Select (1-3, Enter=first): _
 
 The script validates:
 
-1. ? **Subscription Status** - Active and enabled
-2. ? **Resource Providers** - ARO, Compute, Storage, Network (registration status)
-3. ? **Quota Availability** - DSv3 family vCPUs (40+ required)
-4. ? **Selected VM Availability** - Custom VMs available in region
-5. ? **Zone Support** - VMs available in zones 1, 2, and 3 (ARO requirement)
-6. ? **SKU Restrictions** - No deployment restrictions on SKUs
-7. ? **Network Resources** - Existing VNets (informational)
-8. ? **Pull Secret** - Valid Red Hat authentication file
+1. **Subscription Status** - Active and enabled
+2. **Resource Providers** - ARO, Compute, Storage, Network (registration status)
+3. **Quota Availability** - DSv3 family vCPUs (40+ required)
+4. **Selected VM Availability** - Custom VMs available in region
+5. **Zone Support** - VMs available in zones 1, 2, and 3 (ARO requirement)
+6. **SKU Restrictions** - No deployment restrictions on SKUs
+7. **Network Resources** - Existing VNets (informational)
+8. **Pull Secret** - Valid Red Hat authentication file
 
 #### **Usage Examples**
 
@@ -231,7 +231,7 @@ Validation Results:
   ? Failed: 0
   ??  Warnings: 0
 
-? ALL CRITICAL CHECKS PASSED!
+ALL CRITICAL CHECKS PASSED!
 
 Your subscription is ready to deploy ARO!
 
@@ -246,12 +246,12 @@ Your subscription is ready to deploy ARO!
      -MasterVMSize Standard_D16s_v3 \
      -WorkerVMSize Standard_D8s_v3
 
-?? Save this configuration for deployment!
+Save this configuration for deployment!
 ```
 
 ---
 
-## ?? Detailed Script Documentation
+## Detailed Script Documentation
 
 ### **1. ARO-Quick-Validation.ps1** ? NEW!
 
@@ -330,7 +330,7 @@ Creates service principal with required permissions.
 ```powershell
 .\4-ARO-Create-ServicePrincipal.ps1
 
-# ?? IMPORTANT: Save the displayed credentials!
+# IMPORTANT: Save the displayed credentials!
 # App ID (Client ID): xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 # Password (Secret): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 # Tenant ID: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
@@ -369,7 +369,7 @@ Deploys the ARO cluster (30-45 minutes).
 
 ---
 
-## ?? VM Selection Recommendations
+## VM Selection Recommendations
 
 ### **Development/Testing**
 ```powershell
@@ -401,7 +401,7 @@ Deploys the ARO cluster (30-45 minutes).
 
 ---
 
-## ?? Configuration Files
+## Configuration Files
 
 | File | Purpose | Contains | Security |
 |------|---------|----------|----------|
@@ -410,7 +410,7 @@ Deploys the ARO cluster (30-45 minutes).
 | `aro-cluster-info.json` | Cluster access | URLs, credentials | **HIGH RISK** |
 | `pull-secret.txt` | Red Hat auth | Registry credentials | **HIGH RISK** |
 
-**?? Security Warning:**
+** Security Warning:**
 ```powershell
 # Add to .gitignore
 echo "aro-sp-credentials.json" >> .gitignore
@@ -422,7 +422,7 @@ echo "aro-cluster-info.json" >> .gitignore
 
 ---
 
-## ?? Troubleshooting
+## Troubleshooting
 
 ### **Issue: Insufficient Quota**
 ```
@@ -489,7 +489,7 @@ Error: Pull secret file not found: pull-secret.txt
 
 ---
 
-## ?? Cost Estimation
+## Cost Estimation
 
 ### **Monthly Costs by Configuration**
 
@@ -505,7 +505,7 @@ Error: Pull secret file not found: pull-secret.txt
 - Load Balancers: ~$60/month (2× Standard)
 - Networking: ~$80/month (bandwidth)
 
-**?? Cost Optimization:**
+** Cost Optimization:**
 - Use Azure Reserved Instances (40-60% savings)
 - Enable cluster autoscaling
 - Delete dev/test clusters when not in use
@@ -513,7 +513,7 @@ Error: Pull secret file not found: pull-secret.txt
 
 ---
 
-## ?? Security Best Practices
+## Security Best Practices
 
 ### **1. Credential Management**
 ```powershell
@@ -544,7 +544,7 @@ az keyvault secret show --vault-name myKeyVault --name aro-sp-secret --query val
 
 ---
 
-## ?? Monitoring Deployment
+## Monitoring Deployment
 
 ### **Check Cluster Status**
 ```powershell
@@ -568,7 +568,7 @@ while ($true) {
 
 ---
 
-## ?? Additional Resources
+## Additional Resources
 
 ### **Documentation**
 - [ARO Official Docs](https://docs.microsoft.com/en-us/azure/openshift/)
@@ -589,7 +589,7 @@ while ($true) {
 
 ---
 
-## ?? Quick Reference Commands
+## Quick Reference Commands
 
 ### **Validation & Deployment**
 ```powershell
@@ -626,18 +626,18 @@ az group delete --name aro-eastus-rg --yes --no-wait
 
 ---
 
-## ?? Version History
+## Version History
 
-### **v2.0** (January 2025)
-- ? Added interactive VM selection
-- ? Multi-region support with availability checking
-- ? Enhanced validation with zone verification
-- ? Export report functionality
-- ? Verbose logging mode
-- ? Professional CLI interface
-- ?? Comprehensive documentation
+### **v2.0** (December 2025)
+- Added interactive VM selection
+- Multi-region support with availability checking
+- Enhanced validation with zone verification
+- Export report functionality
+- Verbose logging mode
+- Professional CLI interface
+- Comprehensive documentation
 
-### **v1.0** (November 2024)
+### **v1.0** (November 2025)
 - Initial release
 - Basic validation scripts
 - Automated deployment workflow
@@ -645,7 +645,7 @@ az group delete --name aro-eastus-rg --yes --no-wait
 
 ---
 
-## ?? Contributing
+## Contributing
 
 Contributions welcome! Please:
 1. Fork the repository
@@ -655,23 +655,23 @@ Contributions welcome! Please:
 
 ---
 
-## ?? License
+## License
 
 These scripts are provided as-is for educational and deployment purposes. Use at your own risk.
 
 ---
 
-## ? Star This Repository
+## Star This Repository
 
 If these scripts helped you deploy ARO successfully, please star the repository!
 
 ---
 
 **Version**: 2.0  
-**Last Updated**: January 2025  
+**Last Updated**: December 2025  
 **Tested With**: Azure CLI 2.55.0+, PowerShell 5.1+, ARO 4.14+  
 **Maintainer**: Microsoft  
 
 ---
 
-**Happy Deploying! ??**
+**Happy Deploying! **
