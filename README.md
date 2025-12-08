@@ -30,7 +30,7 @@ Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster de
 
 | Script | Purpose | Time | New Features |
 |--------|---------|------|--------------|
-| **`ARO-Quick-Validation.ps1`** ? | **Enhanced validation with VM selection** | 2-3 min | Interactive menus, real-time checks, export |
+| **`ARO-Quick-Validation.ps1`**  | **Enhanced validation with VM selection** | 2-3 min | Interactive menus, real-time checks, export |
 | `1-ARO-PreFlight-Check.ps1` | Basic subscription readiness check | 2-5 min | Quick validation (legacy) |
 | `2-ARO-Register-Providers.ps1` | Registers Azure resource providers | 5-10 min | Auto-registration with wait |
 | `3-ARO-Create-Network.ps1` | Creates VNet and subnets | 3-5 min | Customizable CIDR ranges |
@@ -227,9 +227,9 @@ The script validates:
 
 Validation Results:
   Total Checks: 10
-  ? Passed: 10
-  ? Failed: 0
-  ??  Warnings: 0
+  Passed: 10
+  Failed: 0
+  Warnings: 0
 
 ALL CRITICAL CHECKS PASSED!
 
@@ -430,9 +430,9 @@ Error: Operation could not be completed as it results in exceeding approved quot
 ```
 
 **Solution:**
-1. Azure Portal ? Quotas ? Compute
+1. Azure Portal > Quotas > Compute
 2. Search: "Standard DSv3 Family vCPUs"
-3. Select region ? Request increase
+3. Select region > Request increase
 4. New limit: 80 vCPUs
 5. Wait 2-24 hours for approval
 
@@ -505,7 +505,7 @@ Error: Pull secret file not found: pull-secret.txt
 - Load Balancers: ~$60/month (2× Standard)
 - Networking: ~$80/month (bandwidth)
 
-** Cost Optimization:**
+**Cost Optimization:**
 - Use Azure Reserved Instances (40-60% savings)
 - Enable cluster autoscaling
 - Delete dev/test clusters when not in use
@@ -674,4 +674,4 @@ If these scripts helped you deploy ARO successfully, please star the repository!
 
 ---
 
-**Happy Deploying! **
+**Happy Deploying!**
