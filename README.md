@@ -31,7 +31,6 @@ Comprehensive PowerShell automation for Azure Red Hat OpenShift (ARO) cluster de
 | Script | Purpose | Time | New Features |
 |--------|---------|------|--------------|
 | **`ARO-Quick-Validation.ps1`**  | **Enhanced validation with VM selection** | 2-3 min | Interactive menus, real-time checks, export |
-| `1-ARO-PreFlight-Check.ps1` | Basic subscription readiness check | 2-5 min | Quick validation (legacy) |
 | `2-ARO-Register-Providers.ps1` | Registers Azure resource providers | 5-10 min | Auto-registration with wait |
 | `3-ARO-Create-Network.ps1` | Creates VNet and subnets | 3-5 min | Customizable CIDR ranges |
 | `4-ARO-Create-ServicePrincipal.ps1` | Creates service principal | 2-3 min | Secure credential storage |
@@ -483,7 +482,7 @@ Error: Pull secret file not found: pull-secret.txt
 **Solution:**
 1. Go to: https://console.redhat.com/openshift/install/azure/aro-provisioned
 2. Sign in with Red Hat account
-3. Navigate: Downloads ? Tokens ? Pull Secret
+3. Navigate: Downloads > Tokens > Pull Secret
 4. Download and save as `pull-secret.txt`
 5. Place in scripts directory
 
